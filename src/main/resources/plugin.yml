@@ -1,0 +1,9 @@
+name: TermPlugin
+version: '0.1'
+main: net.aosy.term.termPlugin.TermPlugin
+api-version: '1.21'
+
+commands:
+  checkweather:
+    description: 東京の天気を取得してチャットに表示します
+    usage: /checkweather
