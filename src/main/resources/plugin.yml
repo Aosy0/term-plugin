@@ -1,5 +1,5 @@
 name: TermPlugin
-version: '0.1'
+version: '${version}'
 main: net.aosy.term.termPlugin.TermPlugin
 api-version: '1.21'
 
@@ -7,3 +7,9 @@ commands:
   checkweather:
     description: 東京の天気を取得してチャットに表示します
     usage: /checkweather
+  checksensor:
+    description: 部屋のセンサーデータを手動で取得します
+    usage: /checksensor
+  getdashboard:
+    description: IoTダッシュボードを入手します
+    usage: /getdashboard
