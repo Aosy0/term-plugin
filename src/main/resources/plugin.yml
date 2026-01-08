@@ -13,3 +13,11 @@ commands:
   getdashboard:
     description: IoTダッシュボードを入手します
     usage: /getdashboard
+  gettraindashboard:
+    description: 公共交通機関ダッシュボードを入手します
+    usage: /gettraindashboard
+  weathersync:
+    description: Toggle real weather synchronization (world weather)
+    usage: /weathersync on|off
+
+
